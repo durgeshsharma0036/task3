@@ -1,0 +1,36 @@
+body {
+    background-color: #f6cfe7e2
+}
+
+h1,
+h2,
+h3 {
+    color: darkblue;
+}
+
+h2 {
+    background-color: lime;
+
+}
+
+#bglime {
+    background-color: gray;
+}
+
+#para {
+    color: green;
+    color: black;
+    font-size: 30px;
+}
+
+#head {
+    color: red;
+}
+
+ol>li {
+    color: yellowgreen;
+}
+
+ul>li {
+    color: mediumvioletred;
+}
